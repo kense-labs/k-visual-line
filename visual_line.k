@@ -1,7 +1,7 @@
 namespace visual_line;
 
 import std;
-import .internal.core;
+import .internal.visual_line_core;
 
 struct LineTrace {
     ok:           bool = false,
@@ -24,7 +24,7 @@ fn trace_line(count: i64, valid_mask: i64, vp_w: i64, vp_h: i64) -> LineTrace {
     var segs: i64 = 0;
     var prev_ok = false;
     for i in 0..count {
-        let valid = core::is_valid(valid_mask, i);
+        let valid = visual_line_core::is_valid(valid_mask, i);
         if valid {
             pts += 1;
             if prev_ok { segs += 1; }

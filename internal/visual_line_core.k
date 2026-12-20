@@ -1,4 +1,4 @@
-namespace core;
+namespace visual_line_core;
 
 fn is_valid(mask: i64, idx: i64) -> bool {
     var b: i64 = 1;
