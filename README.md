@@ -1,6 +1,6 @@
 # k-visual-line
 
-K1363 · 折线面积图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1363 · 折线面积图 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 折线面积图折线段连接器，自动跳过缺失值（sentinel）并在缺失点断开路径而不产生非法绘图坐标。
 
@@ -11,7 +11,7 @@ K1363 · 折线面积图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import visual_line;`：
 
 ```sh
-k add kense-labs/k-visual-line --version "^0.1.0"
+k add kense-labs/k-visual-line --version "^0.1.1"
 k lock
 k audit
 ```
