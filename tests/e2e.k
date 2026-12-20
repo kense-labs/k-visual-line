@@ -12,5 +12,8 @@ fn main() {
 
     let empty = visual_line::trace_line(0, 0, 200, 100);
     assert(empty.ok && empty.valid_points == 0 && empty.segments == 0);
+    assert(visual_line::line_diagnostic(0) == "ok");
+    assert(visual_line::line_diagnostic(1) == "invalid_series_or_viewport");
+    assert(visual_line::line_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
